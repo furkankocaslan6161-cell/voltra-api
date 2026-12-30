@@ -21,19 +21,9 @@ from datetime import datetime, timezone, timedelta
 log = logging.getLogger("voltra-api")
 
 # Ağustos 2026 sonu itibarıyla (Enerji ve Tabii Kaynaklar Bakanlığı açıklaması)
-PERIOD = "2026-08"
-SOURCE_NOTE = "Enerji ve Tabii Kaynaklar Bakanlığı (TEİAŞ verilerine dayalı) aylık kurulu güç dağılımı"
-VALUES_MW = {
-    "hydro": 32331,
-    "sun": 27914,
-    "naturalGas": 25012,
-    "wind": 15434,
-    "domesticCoal": 11565,
-    "importCoal": 10466,
-    "biomass": 2424,
-    "geothermal": 1798,
-}
-TOTAL_MW = 126944  # Bakanlığın açıkladığı toplam; kaynak toplamıyla birebir aynı olmalı
+PERIOD = "2026-11"
+VALUES_MW = {"hydro": 32304, "sun": 29778, "naturalGas": 25005, "wind": 15833, "domesticCoal": 11565, "importCoal": 10466, "biomass": 2419, "geothermal": 1798}
+TOTAL_MW = 129168
 
 
 def seed_installed_capacity() -> bool:
