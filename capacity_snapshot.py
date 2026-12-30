@@ -24,7 +24,7 @@ log = logging.getLogger("voltra-api")
 PERIOD = "2026-11"
 VALUES_MW = {"hydro": 32304, "sun": 29778, "naturalGas": 25005, "wind": 15833, "domesticCoal": 11565, "importCoal": 10466, "biomass": 2419, "geothermal": 1798}
 TOTAL_MW = 129168
-
+SOURCE_NOTE = "Kaynak: T.C. Enerji ve Tabii Kaynaklar Bakanlığı, Kasım 2026 sonu itibarıyla aylık kurulu güç dağılımı."
 
 def seed_installed_capacity() -> bool:
     """Anlık görüntüyü veritabanına yazar (aynı dönem zaten yazılmışsa dokunmaz). Yazdıysa True."""
